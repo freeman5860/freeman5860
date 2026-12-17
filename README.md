@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 Building AI-powered products for the global market. 
 
+[🔗 Kamakura3D](https://github.com/freeman5860/Kamakura3D) — First-person Three.js/WebGL 2 walk down to the Kamakura-Kōkōmae Enoden crossing and Shichirigahama beach
+
 [🔗 TinyPA](https://github.com/freeman5860/TinyPA) — PWA-based personal assistant that turns fragmented thoughts into actionable items, notes, and daily summaries with AI
 
 [🔗 MindCache](https://github.com/freeman5860/MindCache) — Local-First Memory Assistant
